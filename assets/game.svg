@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="A dragon in front of the moon, above a castle, facing a hero with a sword"><title>A dragon in front of the moon, above a castle, facing a hero with a sword</title><clipPath id="r"><rect width="600" height="340" rx="16"/></clipPath><g clip-path="url(#r)"><rect width="600" height="340" fill="#1B2A49"/>
-<g fill="#EEF1F7"><circle cx="60" cy="60" r="4"/><circle cx="118" cy="122" r="3"/><circle cx="548" cy="48" r="4"/><circle cx="470" cy="62" r="3"/><circle cx="36" cy="160" r="3"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="A dragon in front of the moon, above a castle, facing a hero with a sword"><title>A dragon in front of the moon, above a castle, facing a hero with a sword</title><style>.d{animation:hover 2.4s ease-in-out infinite alternate}.wing{transform-origin:290px 165px;animation:flap 1.2s ease-in-out infinite alternate}.sw{transform-origin:494px 168px;animation:swing 1.6s ease-in-out infinite alternate}.fl{transform-origin:85px 175px;animation:flag 1.1s ease-in-out infinite alternate}.t circle{animation:tw 3s ease-in-out infinite alternate}.t circle:nth-child(2n){animation-delay:-1.5s}@keyframes hover{from{transform:translateY(5px)}to{transform:translateY(-3px)}}@keyframes flap{to{transform:scaleY(.72)}}@keyframes swing{from{transform:rotate(-14deg)}to{transform:rotate(12deg)}}@keyframes flag{to{transform:scaleX(.8) skewY(5deg)}}@keyframes tw{to{opacity:.25}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="r"><rect width="600" height="340" rx="16"/></clipPath><g clip-path="url(#r)"><rect width="600" height="340" fill="#1B2A49"/>
+<g class="t" fill="#EEF1F7"><circle cx="60" cy="60" r="4"/><circle cx="118" cy="122" r="3"/><circle cx="548" cy="48" r="4"/><circle cx="470" cy="62" r="3"/><circle cx="36" cy="160" r="3"/></g>
 <circle cx="310" cy="136" r="122" fill="#EEF1F7"/>
-<path d="M300 152L296 66L292 14Q250 16 226 44L270 120Z" fill="#7A1F2B"/>
-<g fill="#8A0303"><path d="M302 160L262 72L238 30Q186 42 154 94Q184 84 198 110Q220 96 234 124Q252 112 262 142Q274 138 284 170Z"/>
+<g class="d"><path class="wing" d="M300 152L296 66L292 14Q250 16 226 44L270 120Z" fill="#7A1F2B"/>
+<g fill="#8A0303"><path class="wing" d="M302 160L262 72L238 30Q186 42 154 94Q184 84 198 110Q220 96 234 124Q252 112 262 142Q274 138 284 170Z"/>
 <ellipse cx="290" cy="172" rx="44" ry="26" transform="rotate(-18 290 172)"/>
 <path d="M300 192Q350 172 343 130Q341 114 358 110L346 82Q308 90 312 126Q314 146 272 156Z"/>
 <path d="M346 82L322 58L356 72L376 78L410 96L406 105L374 106L400 117L393 124L360 120L340 110Z"/>
 <path d="M276 188L264 220H290L284 208L302 190ZM306 186L314 214H338L328 202L328 176Z"/>
 <path d="M264 182Q222 208 206 178Q198 158 210 146" fill="none" stroke="#8A0303" stroke-width="11" stroke-linecap="round"/><path d="M194 152L212 118L228 150Z"/></g>
 <circle cx="368" cy="91" r="4" fill="#EEF1F7"/>
-<path d="M28 340V214h22.0v14h22.0v-14h22.0v14h22.0v-14h22.0V340Z" fill="#0E1527"/><path d="M440 340V196h26.0v14h26.0v-14h26.0v14h26.0v-14h26.0V340Z" fill="#0E1527"/><rect y="290" width="600" height="50" fill="#0E1527"/><path d="M138 340V272h60.4v14h60.4v-14h60.4v14h60.4v-14h60.4V340Z" fill="#0E1527"/>
-<path d="M83 214V162" stroke="#EEF1F7" stroke-width="5"/><path d="M85 162L128 175L85 190Z" fill="#7A1F2B"/>
+</g><path d="M28 340V214h22.0v14h22.0v-14h22.0v14h22.0v-14h22.0V340Z" fill="#0E1527"/><path d="M440 340V196h26.0v14h26.0v-14h26.0v14h26.0v-14h26.0V340Z" fill="#0E1527"/><rect y="290" width="600" height="50" fill="#0E1527"/><path d="M138 340V272h60.4v14h60.4v-14h60.4v14h60.4v-14h60.4V340Z" fill="#0E1527"/>
+<path d="M83 214V162" stroke="#EEF1F7" stroke-width="5"/><path class="fl" d="M85 162L128 175L85 190Z" fill="#7A1F2B"/>
 <g fill="#00785A"><path d="M70 340v-50a13 13 0 0 1 26 0v50ZM492 340v-60a13 13 0 0 1 26 0v60Z"/></g>
 <path d="M484 196L496 150H516L528 196Z" fill="#00785A"/><circle cx="506" cy="138" r="13" fill="#EEF1F7"/>
-<path d="M494 168L452 118" stroke="#EEF1F7" stroke-width="7" stroke-linecap="round"/><path d="M474 164L490 150" stroke="#EEF1F7" stroke-width="6" stroke-linecap="round"/></g></svg>
+<g class="sw"><path d="M494 168L452 118" stroke="#EEF1F7" stroke-width="7" stroke-linecap="round"/><path d="M474 164L490 150" stroke="#EEF1F7" stroke-width="6" stroke-linecap="round"/></g></g></svg>
