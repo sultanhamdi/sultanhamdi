@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="A red Formula 1 car on track"><title>A red Formula 1 car on track</title><clipPath id="r"><rect width="600" height="340" rx="16"/></clipPath><g clip-path="url(#r)"><rect width="600" height="340" fill="#00785A"/>
+<circle cx="470" cy="88" r="46" fill="#EEF1F7"/>
+<rect y="276" width="600" height="64" fill="#0E1527"/><rect x="0" y="260" width="50" height="16" fill="#EEF1F7"/><rect x="50" y="260" width="50" height="16" fill="#8A0303"/><rect x="100" y="260" width="50" height="16" fill="#EEF1F7"/><rect x="150" y="260" width="50" height="16" fill="#8A0303"/><rect x="200" y="260" width="50" height="16" fill="#EEF1F7"/><rect x="250" y="260" width="50" height="16" fill="#8A0303"/><rect x="300" y="260" width="50" height="16" fill="#EEF1F7"/><rect x="350" y="260" width="50" height="16" fill="#8A0303"/><rect x="400" y="260" width="50" height="16" fill="#EEF1F7"/><rect x="450" y="260" width="50" height="16" fill="#8A0303"/><rect x="500" y="260" width="50" height="16" fill="#EEF1F7"/><rect x="550" y="260" width="50" height="16" fill="#8A0303"/>
+<g stroke="#EEF1F7" stroke-width="6" stroke-linecap="round"><path d="M18 150H50M6 182H62M22 214H58"/></g>
+<path d="M104 150L130 206" stroke="#0E1527" stroke-width="14"/>
+<path d="M110 206L152 180Q214 168 244 122L266 117Q280 120 284 160L334 162Q440 174 540 216L548 234H110Z" fill="#8A0303"/>
+<path d="M205 236Q212 192 268 190H342Q372 202 388 236Z" fill="#0E1527"/>
+<path d="M352 182Q440 192 508 218" fill="none" stroke="#EEF1F7" stroke-width="6" stroke-linecap="round"/>
+<circle cx="307" cy="149" r="18" fill="#EEF1F7"/><path d="M308 141H325V152H308Z" fill="#0E1527"/>
+<path d="M280 136Q322 112 352 166" fill="none" stroke="#0E1527" stroke-width="8" stroke-linecap="round"/>
+<path d="M76 118H140V132H130L122 168H84Z" fill="#8A0303"/><rect x="70" y="114" width="76" height="13" rx="3" fill="#EEF1F7"/>
+<path d="M492 236H574V214H562L556 226H492Z" fill="#EEF1F7"/>
+<circle cx="166" cy="218" r="42" fill="#0E1527"/><circle cx="166" cy="218" r="31" fill="none" stroke="#EEF1F7" stroke-width="4"/><circle cx="166" cy="218" r="17" fill="#EEF1F7"/><circle cx="166" cy="218" r="6" fill="#0E1527"/><circle cx="448" cy="218" r="42" fill="#0E1527"/><circle cx="448" cy="218" r="31" fill="none" stroke="#EEF1F7" stroke-width="4"/><circle cx="448" cy="218" r="17" fill="#EEF1F7"/><circle cx="448" cy="218" r="6" fill="#0E1527"/></g></svg>
